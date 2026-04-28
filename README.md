@@ -59,7 +59,7 @@ finthyra/
 ├── db/migrations/       # Database schema and migrations
 ├── .github/workflows/   # GitHub Actions automation
 └── requirements.txt
-
+```
 Why We Built This
 
 We built Finthyra to strengthen our skills in data engineering, backend data handling, financial analytics, and dashboard development.
